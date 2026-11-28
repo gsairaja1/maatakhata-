@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/customerledgerdrawer.tsx","./src/components/voicereceiptdrawer.tsx","./src/db/ledgerdb.ts","./src/hooks/usevoiceengine.ts","./src/types/ledger.ts","./src/utils/nluparser.ts","./src/utils/whatsappreceipt.ts"],"version":"5.9.3"}

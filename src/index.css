@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f4f4f5;
+    color: #111827;
+    font-family: 'Noto Sans Telugu', 'Noto Sans Devanagari', Inter, system-ui, sans-serif;
+  }
+}
+
+@keyframes wavePulse {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.waveform-bar {
+  animation: wavePulse 0.85s ease-in-out infinite;
+}
